@@ -44,14 +44,14 @@
     "@vanilla-extract/vite-plugin": "^5.1.4",
     "html-to-image": "^1.11.13",
     "lucide-react": "^0.562.0",
-    "react": "^19.1.0",
+    "react": "^19.2.4",
     "react-dom": "^19.1.0",
     "recharts": "^3.6.0",
     "zustand": "^5.0.9"
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2",
-    "@types/react": "^19.1.8",
+    "@types/react": "^19.2.10",
     "@types/react-dom": "^19.1.6",
     "@vitejs/plugin-react": "^4.6.0",
     "knip": "^5.79.0",
